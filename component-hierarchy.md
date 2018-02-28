@@ -30,6 +30,6 @@ PostsIndexContainer
 UserSearch
 -------------------------------------------------------------------------
 probably has a container and a search index to find the user and constantly update the list
-https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/User_Search.png
+![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/User_Search.png)
 
 Will Update More Content with details once I learn more!
