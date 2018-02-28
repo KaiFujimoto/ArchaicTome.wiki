@@ -32,8 +32,7 @@ UserSearch
 probably has a container and a search index to find the user and constantly update the list
 ![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/User_Search.png)
 If the user presses enter: this needs to happen => 
-![](https://github.com/KaiFujimoto/Fakebook/blob/master/_depreciated/User_Search.png)
-
+![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/Finding_friend_page.png)
 Add Friend
 -------------------------------------------------------------------------
 from user search goes to profile that's structured just like user's own profile
