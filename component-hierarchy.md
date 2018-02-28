@@ -10,7 +10,7 @@
 Navbar
 -------------------------------------------------------------------------
 Navbar 
-https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/NavBar.png
+![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/NavBar.png)
 
 Session Form
 -------------------------------------------------------------------------
