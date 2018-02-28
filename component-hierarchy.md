@@ -31,5 +31,11 @@ UserSearch
 -------------------------------------------------------------------------
 probably has a container and a search index to find the user and constantly update the list
 ![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/User_Search.png)
+If the user presses enter: this needs to happen => 
+![](https://github.com/KaiFujimoto/Fakebook/blob/master/_depreciated/User_Search.png)
 
+Add Friend
+-------------------------------------------------------------------------
+from user search goes to profile that's structured just like user's own profile
+![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/_depreciated/Friend%3AUnfriend_person.png)
 Will Update More Content with details once I learn more!
