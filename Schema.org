@@ -27,6 +27,12 @@ Comments:
 | t.string | title | null: false |
 | t.string | body | null: false |
 
+Profiles:
+|---------------|---------------|---------------|
+| *type* | *label* | *conditions* |
+| t.integer |  id  | null: false |
+| t.integer |  user_id  | null: false |
+
 -----------------------------------------------------------------------------
 JOIN TABLES:
 
