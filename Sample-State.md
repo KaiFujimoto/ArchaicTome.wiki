@@ -65,21 +65,21 @@
         img_url: "http://friesbeforeguys.com"
       }
     }
-  },
-
-  ui: {
+    ui: {
     loading: true/false
-  },
+    },
 
-  errors: {
+    errors: {
     login: ["Incorrect username/password combination"],
     postForm: ["Posts should have content!"],
     liking: ["You already liked this comment!"]
-  },
+    },
 
-  session: {
+    session: {
     id: 30,
     username: "ilikebacon",
     img_url: "http://ilikebacon.com"
-  }
+    }
+  },
+
 }
