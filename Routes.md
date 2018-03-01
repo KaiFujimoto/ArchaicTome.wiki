@@ -11,7 +11,7 @@
 - /post/:postId/edit - update post
 - /post/:commentId/edit - update comment 
 
-===============================
+--------------------------------
 
 ## API Endpoints
 --------------------------------
