@@ -21,8 +21,6 @@ Probably has a route to create/new_user or something
 
 Dashboard/Profile 
 -------------------------------------------------------------------------
-General Layout
-![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Dashboard_Sectioned.png)
 Detailed Layout
 ![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Dashboard_Sectioned_details.png)
 
