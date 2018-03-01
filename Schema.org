@@ -9,6 +9,9 @@ Users:
 | t.integer |  id  | null: false |
 | t.string | username | null: false |
 | t.string | password | null: false |
+| t.string | email  | null: false |
+| t.integer | birthday  | null: false |
+| t.string | gender  | null: false, options: [:M, :F] |
 | t.string | friends | (will allow null) |
 
 Posts:
@@ -33,6 +36,7 @@ Profiles:
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
 | t.integer |  user_id  | null: false |
+| t.string | description  | null: false |
 
 -----------------------------------------------------------------------------
 JOIN TABLES:
