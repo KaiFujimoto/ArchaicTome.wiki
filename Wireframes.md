@@ -20,6 +20,9 @@ Post Form
 - PostFormContainer
   - PostForm
 
+-----------------------------
+When I finish the main things, I want to add the following:
+
 User Search 
 - UserSearchIndexContainer
   - UserSearchIndex
