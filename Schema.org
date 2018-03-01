@@ -7,7 +7,6 @@ Users:
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
-| t.string | username | null: false |
 | t.string | password | null: false |
 | t.string | email  | null: false |
 | t.integer | birthday  | null: false |
