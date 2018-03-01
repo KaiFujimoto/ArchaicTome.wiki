@@ -1,6 +1,6 @@
 Fakebook, a Facebook clone, is a social media application that allows users to publicly share posts, view posts, like posts, and add/find Friends.
 
-Game Plan:
+** Game Plan:
 1. New account creation, login, and guest/demo login (1 day)
 2. Production README (updated throughout)
 3. Hosting on Heroku (0.5 days)
@@ -10,8 +10,8 @@ Game Plan:
 7. Feature 4: Comments/posting on each others' walls (1 day)
 8. Feature 5: News Feed (1 day)
 9. Work on Bonus features
-
-Recommended MVPs:
+--------------------------------
+*** Recommended MVPs:
 1. Facebook
 2. Profiles
 3. Friending
