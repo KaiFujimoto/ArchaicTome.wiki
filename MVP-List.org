@@ -1,4 +1,4 @@
-Fakebook, a Facebook clone, is a social media application that allows users to publicly share posts, view posts, like posts, and add/find Friends.
+ArchaicTome, a Facebook clone, is a social media application that allows users to publicly share posts, view posts, and add/find Friends.
 
 ** Game Plan:
 1. New account creation, login, and guest/demo login (1 day)
