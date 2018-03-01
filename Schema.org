@@ -1,5 +1,6 @@
 Schema: 
 Contains: Users, Profiles, Posts, Comments, Friendships
+--------------------------------------------------------
 NoteToSelf: Add Likes into the mix later?
 
 Users:
