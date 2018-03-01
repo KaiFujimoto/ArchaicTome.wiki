@@ -9,10 +9,12 @@
 
 Navbar
 -------------------------------------------------------------------------
+Layout
 ![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/NavBarr.png)
 
 Session Form
 -------------------------------------------------------------------------
+Layout
 ![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/Login_Page.png)
 
 Dashboard/Profile 
