@@ -62,7 +62,9 @@
     errors: {
     login: ["Incorrect username/password combination"],
     postForm: ["Posts should have content!"],
-    commentForm: ["Comments should have content!"]
+    commentForm: ["Comments should have content!"],
+    login: ["Password too short!"],
+    login: ["Email is already taken"]
     },
 
     session: {
