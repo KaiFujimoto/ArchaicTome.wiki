@@ -1,29 +1,29 @@
-Session Form
+** Session Form
 - SessionFormContainer 
   - Session Form 
 
-Main Page
+** Main Page
 - PostsIndexContainer/ ProfileIndexContainer
   - PostIndex
     - PostIndexItem
 
-Profile Page 
+** Profile Page 
 - ProfileIndexContainer
   - PostIndex (probably from the main page)
     - PostIndexItem (probably from the main page)
 
-Post Show
+** Post Show
 - PostShowContainer 
   - PostShow
 
-Post Form
+** Post Form
 - PostFormContainer
   - PostForm
 
 -----------------------------
 When I finish the main things, I want to add the following:
 
-User Search 
+** User Search 
 - UserSearchIndexContainer
   - UserSearchIndex
     -UserSearchIndexItem
