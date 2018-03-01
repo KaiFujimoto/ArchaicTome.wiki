@@ -36,6 +36,7 @@ NoteToSelf: Add Likes into the mix later?
 | t.integer |  id  | null: false |
 | t.integer |  user_id  | null: false |
 | t.string | description  | null: false |
+| t.boolean | private | null: false |
 
 -----------------------------------------------------------------------------
 * JOIN TABLES:
