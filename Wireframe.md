@@ -10,7 +10,7 @@
 Navbar
 -------------------------------------------------------------------------
 Navbar 
-![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/NavBar.png)
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/NavBarr.png)
 
 Session Form
 -------------------------------------------------------------------------
