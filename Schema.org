@@ -1,0 +1,38 @@
+Schema: 
+Contains: Users, Profiles, Posts, Comments, Friendships
+NoteToSelf: Add Likes into the mix later?
+
+Users:
+|---------------|---------------|---------------|
+| *type* | *label* | *conditions* |
+| t.integer |  id  | null: false |
+| t.string | username | null: false |
+| t.string | password | null: false |
+| t.string | friends | (will allow null) |
+
+Posts:
+|---------------|---------------|---------------|
+| *type* | *label* | *conditions* |
+| t.integer |  id  | null: false |
+| t.integer |  user_id  | null: false |
+| t.string | title | null: false |
+| t.string | body | null: false |
+
+Comments:
+|---------------|---------------|---------------|
+| *type* | *label* | *conditions* |
+| t.integer |  id  | null: false |
+| t.integer |  user_id  | null: false |
+| t.integer |  post_id  | null: false |
+| t.string | title | null: false |
+| t.string | body | null: false |
+
+-----------------------------------------------------------------------------
+JOIN TABLES:
+
+Post-Comments:
+|---------------|---------------|---------------|
+| *type* | *label* | *conditions* |
+| t.integer |  id  | null: false |
+| t.integer |  post_id  | null: false |
+| t.integer |  comment_id  | null: false |
