@@ -3,7 +3,7 @@ Contains: Users, Profiles, Posts, Comments, Friendships
 --------------------------------------------------------
 NoteToSelf: Add Likes into the mix later?
 
-Users:
+** Users:
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
@@ -13,7 +13,7 @@ Users:
 | t.string | gender  | null: false, options: [:M, :F] |
 | t.string | friends | (will allow null) |
 
-Posts:
+** Posts:
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
@@ -21,7 +21,7 @@ Posts:
 | t.string | title | null: false |
 | t.string | body | null: false |
 
-Comments:
+** Comments:
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
@@ -30,7 +30,7 @@ Comments:
 | t.string | title | null: false |
 | t.string | body | null: false |
 
-Profiles:
+** Profiles:
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
@@ -38,9 +38,9 @@ Profiles:
 | t.string | description  | null: false |
 
 -----------------------------------------------------------------------------
-JOIN TABLES:
+* JOIN TABLES:
 
-Post-Comments:
+** Post-Comments:
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
