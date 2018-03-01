@@ -21,11 +21,12 @@ Probably has a route to create/new_user or something
 
 Dashboard/Profile 
 -------------------------------------------------------------------------
-PostsIndexContainer/ ProfileIndexContainer
-ProfileIndexContainer
+General Layout
 ![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Dashboard_Sectioned.png)
+Detailed Layout
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Dashboard_Sectioned_details.png)
 
-PostsIndexContainer
+Main Page
 -------------------------------------------------------------------------
 ![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/PostIndexContainer.png)
 
