@@ -36,16 +36,6 @@
       }
     },
 
-    events: {
-      1: {
-        id: 1,
-        event_name: "Eating Potatoes and Steak!",
-        event_description: "BYOB & Get Free Potatoes and Steak 6pm my house!"
-        host_id: 11,
-        location: "lat: 1020393 long: 1029301"
-      }
-    },
-
     profiles: {
       1: {
         user_id: 11,
