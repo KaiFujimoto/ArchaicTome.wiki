@@ -28,7 +28,10 @@ Detailed Layout
 
 Main Page
 -------------------------------------------------------------------------
+General Layout
 ![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/PostIndexContainer.png)
+Detailed Layout
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Main_Page_detailed.png)
 
 UserSearch
 -------------------------------------------------------------------------
