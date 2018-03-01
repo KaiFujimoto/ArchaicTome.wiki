@@ -9,14 +9,10 @@
 
 Navbar
 -------------------------------------------------------------------------
-Navbar 
 ![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/NavBarr.png)
 
 Session Form
 -------------------------------------------------------------------------
-Session Form Container 
-=> session form 
-Probably has a route to create/new_user or something
 ![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/Login_Page.png)
 
 Dashboard/Profile 
