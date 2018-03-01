@@ -70,6 +70,6 @@
     username: "ilikebacon",
     img_url: "http://ilikebacon.com"
     }
-  },
+  }
 
 }
