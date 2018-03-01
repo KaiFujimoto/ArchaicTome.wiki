@@ -23,7 +23,8 @@ Dashboard/Profile
 -------------------------------------------------------------------------
 PostsIndexContainer/ ProfileIndexContainer
 ProfileIndexContainer
-![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/Dashboard_Sectioned.png)
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Dashboard_Sectioned.png)
+
 PostsIndexContainer
 ![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/PostIndexContainer.png)
 
