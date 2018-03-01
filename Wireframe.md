@@ -36,7 +36,7 @@ Detailed Layout
 Add Friend
 -------------------------------------------------------------------------
 from user search goes to profile that's structured just like user's own profile
-![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/Friend%3AUnfriend_person.png)
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Add_Friend.png)
 ## Will Update More Content with details once I learn more!
 -------------------------------------------------------------------------
 IF I FINISH THE ABOVE:
