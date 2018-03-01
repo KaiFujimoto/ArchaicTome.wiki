@@ -13,7 +13,7 @@ NoteToSelf: Add Likes into the mix later?
 | t.integer | birthday  | null: false |
 | t.string | gender  | null: false, options: [:M, :F] |
 | t.string | friends | (will allow null) |
-| t.string | description  | null: false |
+| t.string | description  | (will allow null) |
 | t.boolean | private_profile | null: false |
 
 ** Posts:
