@@ -62,7 +62,7 @@
     errors: {
     login: ["Incorrect username/password combination"],
     postForm: ["Posts should have content!"],
-    liking: ["You already liked this comment!"]
+    commentForm: ["Comments should have content!"]
     },
 
     session: {
