@@ -1,6 +1,6 @@
-Welcome to the Fakebook wiki!
+Welcome to the ArchaicTome wiki!
 
-# **# Fakebird Proposal & Design Documents**
+# **# ArchaicTome Proposal & Design Documents**
 
 [Fakebook Heroku] () (this link doesn't work yet :P)
 
