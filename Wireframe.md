@@ -43,6 +43,6 @@ IF I FINISH THE ABOVE:
 UserSearch
 -------------------------------------------------------------------------
 probably has a container and a search index to find the user and constantly update the list
-![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/User_Search.png)
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/User_Search_bar.png)
 If the user presses enter: this needs to happen => 
-![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/Finding_friend_page.png)
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/User_Search_page.png)
