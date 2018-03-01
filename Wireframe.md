@@ -21,13 +21,13 @@ Probably has a route to create/new_user or something
 
 Dashboard/Profile 
 -------------------------------------------------------------------------
+General Layout
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Dashboard_Sectioned.png)
 Detailed Layout
 ![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Dashboard_Sectioned_details.png)
 
 Main Page
 -------------------------------------------------------------------------
-General Layout
-![](https://raw.githubusercontent.com/KaiFujimoto/Fakebook/master/PrepWork/_depreciated/PostIndexContainer.png)
 Detailed Layout
 ![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/Main_Page_detailed.png)
 
