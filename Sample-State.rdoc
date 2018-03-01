@@ -41,7 +41,8 @@
         gender: F,
         posts: [1],
         comments: [2],
-        img_url: "http://ilikebacon.com"
+        img_url: "http://ilikebacon.com",
+        friends: [12]
       },
       12: {
         id: 12,
@@ -49,7 +50,8 @@
         gender: M,
         posts: [2],
         comments: [1],
-        img_url: "http://friesbeforeguys.com"
+        img_url: "http://friesbeforeguys.com",
+        friends: [11]
       }
     }
     ui: {
