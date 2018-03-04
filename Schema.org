@@ -15,7 +15,6 @@ NoteToSelf: Add Likes into the mix later?
 | t.date | birth_date | null: false |
 | t.string | gender  | null: false, options: [:M, :F] |
 | t.string | location | null: false |
-| t.string | friends | (will allow null) |
 | t.string | description  | (will allow null) |
 | t.string | profile_picture_url | allow null set a default url |
 | t.string | cover_picture_url | allow null set a default url |
