@@ -1,20 +1,41 @@
+** General
+- App
+  - NavBar
+    - Main Page
+
 ** Session Form
 - SessionFormContainer 
   - Session Form 
+- SignUpContainer
+  - SignUpForm
 
-** Main Page
+** Main Page/Feed
 - PostsIndexContainer/ ProfileIndexContainer
   - PostIndex
     - PostIndexItem
+- Post Form
+(later add sidebar container)
 
 ** Profile Page 
 - ProfileIndexContainer
   - PostIndex (probably from the main page)
     - PostIndexItem (probably from the main page)
+- Post Form
+- HeaderContainer
+  - Header 
+    - profile picture, cover photo profilenavbar
+- DescriptionContainer
+  - ListDescriptionItem
+  - InfoAboutUserItem
+- FriendsContainer
+  - FriendsList
+    - FriendsListItem
 
 ** Post Show
 - PostShowContainer 
   - PostShow
+  - comments container
+    comments
 
 ** Post Form
 - PostFormContainer
@@ -27,3 +48,7 @@ When I finish the main things, I want to add the following:
 - UserSearchIndexContainer
   - UserSearchIndex
     -UserSearchIndexItem
+
+** Add sidebar to main index page
+
+** Add Notification Index
