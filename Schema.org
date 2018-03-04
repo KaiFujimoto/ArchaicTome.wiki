@@ -8,18 +8,29 @@ NoteToSelf: Add Likes into the mix later?
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
 | t.string | email | null: false |
+| t.string | first_name | null: false |
+| t.string | last_name | null: false |
 | t.string | password_digest | null: false |
 | t.string | session_token | null: false |
+| t.date | birth_date | null: false |
 | t.string | gender  | null: false, options: [:M, :F] |
+| t.string | location | null: false |
 | t.string | friends | (will allow null) |
 | t.string | description  | (will allow null) |
+| t.string | profile_picture_url | allow null set a default url |
+| t.string | cover_picture_url | allow null set a default url |
+| t.datetime |  created_at  | null: false |
+| t.datetime |  updated_at  | null: false |
 
 ** Posts:
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
-| t.integer |  user_id  | null: false |
+| t.integer |  author_id  | null: false |
+| t.integer |  receiver_id  | null: false |
 | t.string | body | null: false |
+| t.datetime |  created_at  | null: false |
+| t.datetime |  updated_at  | null: false |
 
 ** Comments:
 |---------------|---------------|---------------|
@@ -28,6 +39,9 @@ NoteToSelf: Add Likes into the mix later?
 | t.integer |  user_id  | null: false |
 | t.integer |  post_id  | null: false |
 | t.string | body | null: false |
+| t.integer |  parent_comment_id  | null: false |
+| t.datetime |  created_at  | null: false |
+| t.datetime |  updated_at  | null: false |
 
 -----------------------------------------------------------------------------
 * JOIN TABLES:
@@ -38,3 +52,14 @@ NoteToSelf: Add Likes into the mix later?
 | t.integer |  id  | null: false |
 | t.string |  user_id  | null: false |
 | t.string |  friend_id  | null: false |
+| t.string |  status  | null: false (pending/accepted |
+| t.datetime |  created_at  | null: false |
+| t.datetime |  updated_at  | null: false |
+-----------------------------------------------------------------------------
+-----------------------------------------------------------------------------
+-----------------------------------------------------------------------------
+
+If I finish the above: 
+
+** Notifications:
+** Likes:
