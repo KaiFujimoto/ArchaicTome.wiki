@@ -35,7 +35,7 @@ NoteToSelf: Add Likes into the mix later?
 |---------------|---------------|---------------|
 | *type* | *label* | *conditions* |
 | t.integer |  id  | null: false |
-| t.integer |  user_id  | null: false |
+| t.integer |  author_id  | null: false |
 | t.integer |  post_id  | null: false |
 | t.string | body | null: false |
 | t.integer |  parent_comment_id  | null: false |
