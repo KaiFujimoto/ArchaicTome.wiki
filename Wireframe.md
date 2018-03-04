@@ -32,7 +32,7 @@ Detailed Layout
 Add Friend
 -------------------------------------------------------------------------
 from user search goes to profile that's structured just like user's own profile
-![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/AddFriend.png)
+![](https://raw.githubusercontent.com/KaiFujimoto/ArchaicTome/master/PrepWork/_depreciated/AddFriends.png)
 Add Friend who's profile is private
 ![](https://github.com/KaiFujimoto/ArchaicTome/blob/master/PrepWork/_depreciated/AddFriend_private.png)
 ## Will Update More Content with details once I learn more!
