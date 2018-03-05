@@ -1,6 +1,6 @@
 Welcome to the ArchaicTome wiki!
 
-# **# ArchaicTome Proposal & Design Documents**
+# ** ArchaicTome Proposal & Design Documents**
 
 [Fakebook Heroku] () (this link doesn't work yet :P)
 
